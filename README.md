@@ -36,7 +36,7 @@ Derivatives tab with funding and open interest tables, plus the BTC/ETH on‑cha
 
 Coin detail page with TradingView‑style chart, fundamentals card, and rich info about the asset.
 
-![Coin Detail](./screens/coindetail.png)
+![Coin Detail](./screens/coindetail.jpeg)
 
 ### Futures Journal & Performance
 
