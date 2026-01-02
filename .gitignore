@@ -148,9 +148,9 @@ Desktop.ini
 
 # Screenshots and images (if they're not part of the repo)
 screenshots/
-*.png
-*.jpg
-*.jpeg
+# *.png
+# *.jpg
+# *.jpeg
 *.gif
 *.bmp
 *.ico
